@@ -1,0 +1,58 @@
+PROJECT 02 | CAPTURED TERMINAL SESSION
+A fixed seed makes this demonstration repeatable. Regular play selects a random number.
+Pressing Enter on the file prompt selects sample.txt.
+
+$ python main.py
+
+Number Guessing Game & Word Counter
+1. Play the game
+2. Count words in a file
+3. Quit
+Choose 1, 2, or 3: 1
+
+I picked a number from 1 to 100.
+You have 7 valid guesses.
+Guess 1/7 (1-100): oops
+Enter a whole number, such as 42.
+Guess 1/7 (1-100): 50
+Too low.
+Guess 2/7 (1-100): 90
+Too high.
+Guess 3/7 (1-100): 82
+Correct!
+Attempts used: 3/7
+Round score: 80
+Session best: 80
+Play another round? (y/n): n
+
+Number Guessing Game & Word Counter
+1. Play the game
+2. Count words in a file
+3. Quit
+Choose 1, 2, or 3: 2
+Text file path (Enter for sample.txt): 
+
+File: sample.txt
+Total words: 24
+Unique words: 18
+
+Top 10 words
+Word         Count
+------------ -----
+the              3
+on               3
+it               2
+and              2
+rain             1
+is               1
+raining          1
+all              1
+around           1
+falls            1
+
+Number Guessing Game & Word Counter
+1. Play the game
+2. Count words in a file
+3. Quit
+Choose 1, 2, or 3: 3
+Goodbye!
